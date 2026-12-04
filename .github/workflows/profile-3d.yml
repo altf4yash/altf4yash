@@ -1,0 +1,44 @@
+name: 3D contributions
+
+# Renders profile-3d-contrib/profile-altf4.svg (3D contribution calendar + stats)
+# in the profile's colours, using only the built-in GITHUB_TOKEN.
+on:
+  schedule:
+    - cron: "30 18 * * *" # daily, 00:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["profile-3d-contrib/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-commits
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+
+      - name: Commit and push if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          if git commit -m "chore: update 3D contribution graph"; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

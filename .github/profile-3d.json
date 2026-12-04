@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-altf4.svg",
+  "backgroundColor": "#0B0E14",
+  "foregroundColor": "#E6EDF3",
+  "strongColor": "#FF6B35",
+  "weakColor": "#8B95A7",
+  "radarColor": "#FF6B35",
+  "growingAnimation": true,
+  "contribColors": ["#1A1F29", "#4A2414", "#8A3816", "#D9541F", "#FF8A50"]
+}
