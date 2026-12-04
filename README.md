@@ -57,17 +57,20 @@ I'm **Yash**, a backend and cloud engineer. I build Node.js and TypeScript servi
 ## `~/work`
 
 <p align="center">
-  <img src="assets/card-motor-insurance.svg" width="49%" alt="Motor Insurance Platform: backend to compare and buy motor policies from 8 insurers. TypeScript, Express, MySQL, Prisma, AWS.">
-  <img src="assets/card-admin-api.svg" width="49%" alt="Admin API Rewrite: Laravel admin API rewritten in Node.js and Express, 480+ REST routes, in production.">
-  <a href="https://github.com/altf4yash/RankScope"><img src="assets/card-rankscope.svg" width="49%" alt="RankScope: multi-agent AI crawler that audits websites for SEO, AEO and GEO. View code."></a>
-  <a href="https://github.com/altf4yash/BlockWin"><img src="assets/card-blockwin.svg" width="49%" alt="BlockWin: crypto casino with EVM and TRON wallet deposits, sports bets, a lottery and an admin panel. View code."></a>
-  <a href="https://github.com/altf4yash/Property-Pulse-Land-Registry"><img src="assets/card-property-pulse.svg" width="49%" alt="Property Pulse: Ethereum land registry with sales, admin consensus and IPFS documents. View code."></a>
-  <a href="https://github.com/altf4yash/fund4cause"><img src="assets/card-fund4cause.svg" width="49%" alt="Fund4Cause: Kickstarter-style crowdfunding on Ethereum where contributors approve spending requests. View code."></a>
-  <a href="https://github.com/altf4yash/retraview-web-app"><img src="assets/card-retraview.svg" width="49%" alt="reTraView: MERN app for sharing travel places with JWT login and image uploads. View code."></a>  <img src="assets/card-medseva.svg" width="49%" alt="Medseva Apps: patient and doctor apps on Google Play, plus Jenkins CI/CD for the hospital system.">
-  <img src="assets/card-wesafe.svg" width="49%" alt="WeSafe: emergency-QR safety PWA with push alerts, deployed on AWS.">
+  <a href="https://www.tommyandfurry.com/insurance/motor"><img src="assets/card-motor-insurance.svg" width="49%" alt="Motor Insurance Platform: backend to compare and buy motor policies from 8 insurers. Live in production at tommyandfurry.com/insurance/motor."></a>
+  <a href="https://github.com/altf4yash/BlockWin"><img src="assets/card-blockwin.svg" width="49%" alt="BlockWin: crypto casino with EVM and TRON wallet deposits, sports bets, a lottery and an admin panel. View code on GitHub."></a>
+  <a href="https://propertypulse.netlify.app/"><img src="assets/card-property-pulse.svg" width="49%" alt="Property Pulse: Ethereum land registry with sales, admin consensus and IPFS documents. Live at propertypulse.netlify.app."></a>
+  <a href="https://play.google.com/store/apps/details?id=com.cellbeans.patient"><img src="assets/card-medseva.svg" width="49%" alt="Medseva Apps: patient and doctor apps on Google Play, plus Jenkins CI/CD for the hospital system."></a>
 </p>
 
-<p align="center"><sub>Cards marked <b>view code</b> open the repo. Employer and client code stays private.</sub></p>
+<p align="center">
+  <sub>
+    🛡️ Motor Insurance: <a href="https://www.tommyandfurry.com/insurance/motor"><b>live</b></a>
+    &nbsp;·&nbsp; 🎰 BlockWin: <a href="https://github.com/altf4yash/BlockWin"><b>code</b></a>
+    &nbsp;·&nbsp; 🏠 Property Pulse: <a href="https://propertypulse.netlify.app/"><b>live</b></a> / <a href="https://github.com/altf4yash/Property-Pulse-Land-Registry"><b>code</b></a>
+    &nbsp;·&nbsp; 🩺 Medseva: <a href="https://play.google.com/store/apps/details?id=com.cellbeans.patient"><b>Patient</b></a> / <a href="https://play.google.com/store/apps/details?id=com.cellbeans.doctor"><b>Doc</b></a>
+  </sub>
+</p>
 
 ## `~/activity`
 
