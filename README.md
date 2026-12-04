@@ -10,6 +10,9 @@
   <a href="https://x.com/conqryash007"><img src="assets/social-x.svg" height="60" alt="X: @conqryash007"></a>
   <a href="https://leetcode.com/conqryash007/"><img src="assets/social-leetcode.svg" height="60" alt="LeetCode: conqryash007"></a>
   <a href="mailto:guptayash200010@gmail.com"><img src="assets/social-email.svg" height="60" alt="Email: guptayash200010@gmail.com"></a>
+  <br>
+  <a href="https://yashgportfolio.netlify.app/"><img src="assets/social-portfolio.svg" height="60" alt="Portfolio: yashgportfolio.netlify.app"></a>
+  <a href="https://buymeacoffee.com/altf4yash"><img src="assets/social-coffee.svg" height="60" alt="Buy me a coffee: buymeacoffee.com/altf4yash"></a>
 </p>
 
 ## `~/about`
@@ -19,6 +22,7 @@ I'm **Yash**, a backend and cloud engineer. I build Node.js and TypeScript servi
 - 🛠️ **Now:** Software Engineer at **Dreamworks Alliance**, building the backend of a motor insurance platform integrated with 8 insurers, and moving production from AWS to NeevCloud.
 - ⚡ **Shipped:** a 480+ route admin API rewrite (Laravel to Node.js), React Native apps on Google Play, and crypto payment backends for Web3 platforms.
 - 🎥 **Teaching:** AI tech on my YouTube channel [**The Skill File**](https://www.youtube.com/@TheSkillFile). Every video gives away a free skill file, all of them in [this repo](https://github.com/altf4yash/Ai-Video-Editor-Skill-FIles).
+- 🌐 **Portfolio:** [yashgportfolio.netlify.app](https://yashgportfolio.netlify.app/)
 - 🎓 **Background:** B.Tech IT, IIIT Bhubaneswar · Tech Lead, GeeksforGeeks chapter · Core member, Google Developer Student Club · 1st prize, GfG Geek Fiesta web dev hackathon.
 
 ## `~/stack`
@@ -55,13 +59,15 @@ I'm **Yash**, a backend and cloud engineer. I build Node.js and TypeScript servi
 <p align="center">
   <img src="assets/card-motor-insurance.svg" width="49%" alt="Motor Insurance Platform: backend to compare and buy motor policies from 8 insurers. TypeScript, Express, MySQL, Prisma, AWS.">
   <img src="assets/card-admin-api.svg" width="49%" alt="Admin API Rewrite: Laravel admin API rewritten in Node.js and Express, 480+ REST routes, in production.">
+  <a href="https://github.com/altf4yash/RankScope"><img src="assets/card-rankscope.svg" width="49%" alt="RankScope: multi-agent AI crawler that audits websites for SEO, AEO and GEO. View code."></a>
+  <a href="https://github.com/altf4yash/BlockWin"><img src="assets/card-blockwin.svg" width="49%" alt="BlockWin: crypto casino with EVM and TRON wallet deposits, sports bets, a lottery and an admin panel. View code."></a>
+  <a href="https://github.com/altf4yash/Property-Pulse-Land-Registry"><img src="assets/card-property-pulse.svg" width="49%" alt="Property Pulse: land registry recording ownership transfers on Ethereum. View code."></a>
+  <a href="https://github.com/altf4yash/retraview-web-app"><img src="assets/card-retraview.svg" width="49%" alt="reTraView: MERN travel review platform. View code."></a>
   <img src="assets/card-medseva.svg" width="49%" alt="Medseva Apps: patient and doctor apps on Google Play, plus Jenkins CI/CD for the hospital system.">
-  <img src="assets/card-rankscope.svg" width="49%" alt="RankScope: AI SEO dashboard with Puppeteer crawling, Search Console sync and n8n automation.">
-  <img src="assets/card-property-pulse.svg" width="49%" alt="Property Pulse: land registry recording ownership transfers on Ethereum.">
   <img src="assets/card-wesafe.svg" width="49%" alt="WeSafe: emergency-QR safety PWA with push alerts, deployed on AWS.">
 </p>
 
-<p align="center"><sub>Employer and client code stays private. My public repos are pinned below.</sub></p>
+<p align="center"><sub>Cards marked <b>view code</b> open the repo. Employer and client code stays private.</sub></p>
 
 ## `~/activity`
 
@@ -93,7 +99,9 @@ I'm **Yash**, a backend and cloud engineer. I build Node.js and TypeScript servi
 <br>
 
 <p align="center">
-  📫 The fastest way to reach me is <a href="mailto:guptayash200010@gmail.com">email</a> or <a href="https://www.linkedin.com/in/guptayash007/">LinkedIn</a>.
+  📫 The fastest way to reach me is <a href="mailto:guptayash200010@gmail.com">email</a> or <a href="https://www.linkedin.com/in/guptayash007/">LinkedIn</a>. More of my work is on my <a href="https://yashgportfolio.netlify.app/">portfolio</a>.
+  <br><br>
+  ☕ If a skill file or a repo here saved you time, <a href="https://buymeacoffee.com/altf4yash"><b>buy me a coffee</b></a>.
   <br><br>
   Thanks for stopping by. Whatever you do, don't press <kbd>Alt</kbd> + <kbd>F4</kbd>.
   <br><br>
