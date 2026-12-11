@@ -95,7 +95,7 @@ I'm **Yash**, a backend and cloud engineer. I build Node.js and TypeScript servi
 <a href="https://www.youtube.com/@TheSkillFile?sub_confirmation=1"><img src="assets/youtube.svg" width="100%" alt="The Skill File on YouTube: AI tech, built in public. Every video gives away a free skill file. Subscribe."></a>
 
 <p align="center">
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/watch?v=k77yWqAkC_g"><img width="32%" src="https://i.ytimg.com/vi/k77yWqAkC_g/hqdefault.jpg" alt="Do Claude Code Token Savers Actually Work? &lpar;Free Skill&rpar;" title="Do Claude Code Token Savers Actually Work? &lpar;Free Skill&rpar;"></a><a href="https://www.youtube.com/watch?v=2B8xwswH-1k"><img width="32%" src="https://i.ytimg.com/vi/2B8xwswH-1k/hqdefault.jpg" alt="I Made Johnny Harris Maps With Claude Code &lpar;Free Skill&rpar;" title="I Made Johnny Harris Maps With Claude Code &lpar;Free Skill&rpar;"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/_9aP5m8Sa6g"><img width="32%" src="https://i.ytimg.com/vi/_9aP5m8Sa6g/hqdefault.jpg" alt="All 3 Claude Animation Skills Got This Wrong #claude" title="All 3 Claude Animation Skills Got This Wrong #claude"></a><a href="https://www.youtube.com/watch?v=NGHHRN59NXQ"><img width="32%" src="https://i.ytimg.com/vi/NGHHRN59NXQ/hqdefault.jpg" alt="I Tested 3 Free Claude Animation Skills &lpar;Same Prompt&rpar;" title="I Tested 3 Free Claude Animation Skills &lpar;Same Prompt&rpar;"></a><a href="https://www.youtube.com/watch?v=k77yWqAkC_g"><img width="32%" src="https://i.ytimg.com/vi/k77yWqAkC_g/hqdefault.jpg" alt="Do Claude Code Token Savers Actually Work? &lpar;Free Skill&rpar;" title="Do Claude Code Token Savers Actually Work? &lpar;Free Skill&rpar;"></a><!-- YOUTUBE:END -->
 </p>
 
 <br>
